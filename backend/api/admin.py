@@ -1,3 +1,5 @@
 from django.contrib import admin
+from .models import Ping, PingResponse
 
-# Register your models here.
+admin.site.register(Ping)
+admin.site.register(PingResponse)
