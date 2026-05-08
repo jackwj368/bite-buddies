@@ -16,9 +16,11 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from api.views import test
+from api.views import ping_list, create_ping, respond_to_ping
 
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("test/", test),
+    path("api/pings/", ping_list),
+    path("api/pings/create/", create_ping),
+    path("api/pings/<int:ping_id>/respond/", respond_to_ping),
 ]
